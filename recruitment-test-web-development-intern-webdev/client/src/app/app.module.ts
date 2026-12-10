@@ -5,6 +5,7 @@ import { BrowserModule } from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { HomeComponent } from './pages/home/home.component';
+import { UserDetailsComponent } from './pages/users/user-details/user-details.component';
 import { UserListComponent } from './pages/users/user-list/user-list.component';
 import { UsersComponent } from './pages/users/users.component';
 
@@ -14,6 +15,7 @@ import { UsersComponent } from './pages/users/users.component';
     HomeComponent,
     UsersComponent,
     UserListComponent,
+    UserDetailsComponent,
   ],
   imports: [BrowserModule, AppRoutingModule],
   providers: [provideHttpClient()],

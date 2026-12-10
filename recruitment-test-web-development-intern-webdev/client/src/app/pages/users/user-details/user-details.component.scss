@@ -1,0 +1,23 @@
+.details {
+  margin-top: 2rem;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.4rem 1rem;
+  margin: 0;
+}
+
+dt {
+  font-weight: 600;
+}
+
+dd {
+  margin: 0;
+}
+
+.placeholder {
+  margin-top: 2rem;
+  color: #666;
+}
